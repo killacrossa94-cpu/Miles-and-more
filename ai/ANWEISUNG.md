@@ -85,7 +85,8 @@ Erfahrungswerte:
    gegenüber `standardMiles`. Alle übrigen übernimmst du trotzdem, mit `cashPrice: null`.
 6. **Prämientabelle** (`data/award-chart.json`): Nur wenn `rows` leer ist oder `stand` älter als 180 Tage, lies die offizielle Tabelle
    (URL in der Datei) und trage Strecke und Meilen je Klasse ein. `stand` setzt du auf das Datum der Tabelle.
-   Diese Datei bearbeitest du direkt.
+   Die Werte gelten für Hin- und Rückflug, deshalb `tripType: "roundtrip"`. Diese Datei bearbeitest du direkt.
+   Lässt sich das PDF nicht lesen, bleibt eine vorhandene Tabelle unverändert stehen. Melde `award-chart` dann nur als `error`, wenn `rows` leer ist.
 7. Schreibe das Ergebnis nach **AUSGABE** (Aufbau siehe unten) und führe dann aus:
    `node scripts/apply-update.mjs <AUSGABE>`.
    Meldet das Skript abgelehnte Angebote (✗), korrigiere die Datei und führe es erneut aus.
