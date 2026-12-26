@@ -106,6 +106,8 @@ Hake jeden Punkt ab, bevor du den Lauf beendest:
 - [ ] `apply-update` ist durchgelaufen. Ohne diesen Schritt ist nichts gespeichert.
 - [ ] Für jedes Angebot der Auswahl aus Schritt 5 (höchstens 25) wurde ein Barpreis gesucht. Nur wenn nichts Passendes
       gefunden wurde, bleibt `cashPrice: null`.
+- [ ] Alle Airlines und Ziele der Quelle sind erfasst. Nennt die Quelle eine Gesamtzahl (z. B. „245 Einträge“), stimmt sie mit
+      der Zahl der übernommenen und einzeln verworfenen Angebote überein.
 - [ ] Reisezeitraum (`travelPeriod`) ist eingetragen, wenn die Quelle ihn nennt.
 - [ ] Meldet `apply-update` „Lücken“ bei Angeboten der Auswahl und sind noch Suchen frei, wurden sie recherchiert und
       `apply-update` erneut ausgeführt.
@@ -159,6 +161,12 @@ Regeln für die Felder:
   „ab allen deutschen Eurowings-Flughäfen“ oder „ab allen polnischen Flughäfen“, dann ohne `iata`:
   `{ "iata": null, "label": "alle Eurowings-Flughäfen in Deutschland", "country": "DE" }`. Erfinde keine Flughäfen.
   Den Barpreis suchst du dann für die gängigste Strecke (z. B. ab FRA) und nennst das in `cashPrice.source.name`.
+- **Abflug bei Meilenschnäppchen:** Sie gelten von oder nach dem Heimatmarkt der Airline. Nennt die Quelle nur das Land
+  („Direktflüge von oder nach Deutschland“), ist das **eindeutig genug** und kein Grund, ein Angebot zu verwerfen. Trage ein:
+  Brussels Airlines `BRU`, Luxair `LUX`; sonst als Abflugregion ohne `iata`: Eurowings „Flughäfen in Deutschland“ (`DE`),
+  LOT „Flughäfen in Polen“ (`PL`), ITA Airways „Flughäfen in Italien“ (`IT`), Croatia Airlines „Flughäfen in Kroatien“ (`HR`).
+  Nennt die Quelle für ein Angebot einen genauen Flughafen oder für die Airline eine andere Regel, gilt die Quelle.
+  Das genannte Ziel ist immer `destination`, auch bei Inlandszielen (z. B. Eurowings nach Hamburg).
 - `cabin`: `economy`, `premium_economy`, `business` oder `first`. `tripType`: `roundtrip` oder `oneway`.
 - `destination.region`: `Deutschland`, `Europa`, `Nordafrika`, `Naher Osten`, `Afrika`, `Nordamerika`,
   `Mittelamerika & Karibik`, `Südamerika`, `Asien`, `Indischer Subkontinent` oder `Ozeanien`.
