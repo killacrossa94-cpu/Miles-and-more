@@ -94,6 +94,17 @@ jobs:
           node -e "const r=require('./.ai-run/claude-main.json'); console.log('Ergebnis:', r.subtype, '| Runden:', r.num_turns, '| Fehler:', r.is_error)"
           node scripts/ai-run-end.mjs | tee .ai-run/searches-main.txt
 
+      - name: Prüfen, ob gespeichert wurde
+        run: |
+          # apply-update schreibt data/last-ai-run.json bei jedem Lauf neu, auch bei null Angeboten.
+          # Ist die Datei unverändert, wurde nichts übernommen (z. B. weil ein Befehl abgelehnt wurde).
+          if [ -z "$(git status --porcelain -- data/last-ai-run.json)" ]; then
+            echo "::error::Der KI-Lauf hat nichts gespeichert (apply-update lief nicht durch). Claudes Abschlussmeldung steht im Protokoll."
+            node -e "const r=require('./.ai-run/claude-main.json'); console.log(String(r.result).replace(/^/gm, '> ')); console.log('Abgelehnte Befehle:', (r.permission_denials ?? []).length)"
+            exit 1
+          fi
+          echo "SAVED=ja" >> "$GITHUB_ENV"
+
       - name: Prüfen und Seite testen
         run: |
           npm test
@@ -142,7 +153,11 @@ jobs:
         run: |
           {
             echo "## KI-Lauf mit $MODEL"
-            [ -f data/last-ai-run.json ] && node -e "const r=require('./data/last-ai-run.json');console.log('Neu: '+r.added+', geändert: '+r.changed+', entfernt: '+r.removed+', verworfen: '+r.discarded+', abgelehnt: '+r.rejected)"
+            if [ "$SAVED" = "ja" ]; then
+              node -e "const r=require('./data/last-ai-run.json');console.log('Neu: '+r.added+', geändert: '+r.changed+', entfernt: '+r.removed+', verworfen: '+r.discarded+', abgelehnt: '+r.rejected)"
+            else
+              echo "**Nichts gespeichert.** Die Seite zeigt weiter den alten Stand."
+            fi
             [ -f .ai-run/searches-main.txt ] && cat .ai-run/searches-main.txt
             if [ -f data/incoming/compare.json ] && [ -f data/incoming/update.json ]; then
               node scripts/compare.mjs data/incoming/update.json data/incoming/compare.json
