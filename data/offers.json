@@ -6,6 +6,3831 @@
       "offerType": "meilenschnaeppchen",
       "sourceId": "blog-meilenoptimieren",
       "airline": {
+        "code": "AZ",
+        "name": "ITA Airways"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Italien",
+        "country": "IT"
+      },
+      "destination": {
+        "iata": "ALG",
+        "city": "Algier",
+        "country": "DZ",
+        "countryName": "Algerien",
+        "region": "Nordafrika"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 43000,
+      "standardMiles": 75000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-03-15",
+        "to": "2027-04-30"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:az:it*:alg:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "AZ",
+        "name": "ITA Airways"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Italien",
+        "country": "IT"
+      },
+      "destination": {
+        "iata": "ALG",
+        "city": "Algier",
+        "country": "DZ",
+        "countryName": "Algerien",
+        "region": "Nordafrika"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 26000,
+      "standardMiles": 42000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-03-15",
+        "to": "2027-04-30"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:az:it*:alg:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "AZ",
+        "name": "ITA Airways"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Italien",
+        "country": "IT"
+      },
+      "destination": {
+        "iata": "AMS",
+        "city": "Amsterdam",
+        "country": "NL",
+        "countryName": "Niederlande",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:az:it*:ams:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "AZ",
+        "name": "ITA Airways"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Italien",
+        "country": "IT"
+      },
+      "destination": {
+        "iata": "BDS",
+        "city": "Brindisi",
+        "country": "IT",
+        "countryName": "Italien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 20000,
+      "standardMiles": 40000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:az:it*:bds:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "AZ",
+        "name": "ITA Airways"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Italien",
+        "country": "IT"
+      },
+      "destination": {
+        "iata": "BDS",
+        "city": "Brindisi",
+        "country": "IT",
+        "countryName": "Italien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 25000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:az:it*:bds:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "AZ",
+        "name": "ITA Airways"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Italien",
+        "country": "IT"
+      },
+      "destination": {
+        "iata": "FCO",
+        "city": "Rom",
+        "country": "IT",
+        "countryName": "Italien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 20000,
+      "standardMiles": 40000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:az:it*:fco:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "AZ",
+        "name": "ITA Airways"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Italien",
+        "country": "IT"
+      },
+      "destination": {
+        "iata": "FCO",
+        "city": "Rom",
+        "country": "IT",
+        "countryName": "Italien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 25000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:az:it*:fco:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "AZ",
+        "name": "ITA Airways"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Italien",
+        "country": "IT"
+      },
+      "destination": {
+        "iata": "LCY",
+        "city": "London City",
+        "country": "GB",
+        "countryName": "Großbritannien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:az:it*:lcy:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "AZ",
+        "name": "ITA Airways"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Italien",
+        "country": "IT"
+      },
+      "destination": {
+        "iata": "LCY",
+        "city": "London City",
+        "country": "GB",
+        "countryName": "Großbritannien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:az:it*:lcy:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "AZ",
+        "name": "ITA Airways"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Italien",
+        "country": "IT"
+      },
+      "destination": {
+        "iata": "LIN",
+        "city": "Mailand Linate",
+        "country": "IT",
+        "countryName": "Italien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:az:it*:lin:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "AZ",
+        "name": "ITA Airways"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Italien",
+        "country": "IT"
+      },
+      "destination": {
+        "iata": "LIN",
+        "city": "Mailand Linate",
+        "country": "IT",
+        "countryName": "Italien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:az:it*:lin:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "AZ",
+        "name": "ITA Airways"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Italien",
+        "country": "IT"
+      },
+      "destination": {
+        "iata": "MAD",
+        "city": "Madrid",
+        "country": "ES",
+        "countryName": "Spanien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:az:it*:mad:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "AZ",
+        "name": "ITA Airways"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Italien",
+        "country": "IT"
+      },
+      "destination": {
+        "iata": "PMO",
+        "city": "Palermo",
+        "country": "IT",
+        "countryName": "Italien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:az:it*:pmo:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "AZ",
+        "name": "ITA Airways"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Italien",
+        "country": "IT"
+      },
+      "destination": {
+        "iata": "PMO",
+        "city": "Palermo",
+        "country": "IT",
+        "countryName": "Italien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:az:it*:pmo:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "ACE",
+        "city": "Lanzarote",
+        "country": "ES",
+        "countryName": "Spanien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 26000,
+      "standardMiles": 42000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:ace:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "ARN",
+        "city": "Stockholm",
+        "country": "SE",
+        "countryName": "Schweden",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:arn:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "ARN",
+        "city": "Stockholm",
+        "country": "SE",
+        "countryName": "Schweden",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:arn:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "ATH",
+        "city": "Athen",
+        "country": "GR",
+        "countryName": "Griechenland",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:ath:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "BER",
+        "city": "Berlin",
+        "country": "DE",
+        "countryName": "Deutschland",
+        "region": "Deutschland"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 20000,
+      "standardMiles": 40000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:ber:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "BER",
+        "city": "Berlin",
+        "country": "DE",
+        "countryName": "Deutschland",
+        "region": "Deutschland"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 25000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:ber:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "BHX",
+        "city": "Birmingham",
+        "country": "GB",
+        "countryName": "Großbritannien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:bhx:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "BHX",
+        "city": "Birmingham",
+        "country": "GB",
+        "countryName": "Großbritannien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:bhx:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "BIO",
+        "city": "Bilbao",
+        "country": "ES",
+        "countryName": "Spanien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:bio:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "BLQ",
+        "city": "Bologna",
+        "country": "IT",
+        "countryName": "Italien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:blq:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "BRE",
+        "city": "Bremen",
+        "country": "DE",
+        "countryName": "Deutschland",
+        "region": "Deutschland"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 20000,
+      "standardMiles": 40000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:bre:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "BRE",
+        "city": "Bremen",
+        "country": "DE",
+        "countryName": "Deutschland",
+        "region": "Deutschland"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 25000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:bre:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "BUD",
+        "city": "Budapest",
+        "country": "HU",
+        "countryName": "Ungarn",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:bud:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "CAI",
+        "city": "Kairo",
+        "country": "EG",
+        "countryName": "Ägypten",
+        "region": "Nordafrika"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 43000,
+      "standardMiles": 75000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:cai:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "CAI",
+        "city": "Kairo",
+        "country": "EG",
+        "countryName": "Ägypten",
+        "region": "Nordafrika"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 26000,
+      "standardMiles": 42000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:cai:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "CDG",
+        "city": "Paris",
+        "country": "FR",
+        "countryName": "Frankreich",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:cdg:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "CDG",
+        "city": "Paris",
+        "country": "FR",
+        "countryName": "Frankreich",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:cdg:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "CGN",
+        "city": "Köln/Bonn",
+        "country": "DE",
+        "countryName": "Deutschland",
+        "region": "Deutschland"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 20000,
+      "standardMiles": 40000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:cgn:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "CGN",
+        "city": "Köln/Bonn",
+        "country": "DE",
+        "countryName": "Deutschland",
+        "region": "Deutschland"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 25000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:cgn:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "CPH",
+        "city": "Kopenhagen",
+        "country": "DK",
+        "countryName": "Dänemark",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:cph:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "DRS",
+        "city": "Dresden",
+        "country": "DE",
+        "countryName": "Deutschland",
+        "region": "Deutschland"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 20000,
+      "standardMiles": 40000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:drs:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "DRS",
+        "city": "Dresden",
+        "country": "DE",
+        "countryName": "Deutschland",
+        "region": "Deutschland"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 25000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:drs:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "DUS",
+        "city": "Düsseldorf",
+        "country": "DE",
+        "countryName": "Deutschland",
+        "region": "Deutschland"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 20000,
+      "standardMiles": 40000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:dus:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "DUS",
+        "city": "Düsseldorf",
+        "country": "DE",
+        "countryName": "Deutschland",
+        "region": "Deutschland"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 25000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:dus:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "FAO",
+        "city": "Faro",
+        "country": "PT",
+        "countryName": "Portugal",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:fao:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "FNC",
+        "city": "Funchal",
+        "country": "PT",
+        "countryName": "Portugal",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 26000,
+      "standardMiles": 42000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:fnc:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "FUE",
+        "city": "Fuerteventura",
+        "country": "ES",
+        "countryName": "Spanien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 26000,
+      "standardMiles": 42000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:fue:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "GOT",
+        "city": "Göteborg",
+        "country": "SE",
+        "countryName": "Schweden",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:got:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "GRZ",
+        "city": "Graz",
+        "country": "AT",
+        "countryName": "Österreich",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:grz:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "GRZ",
+        "city": "Graz",
+        "country": "AT",
+        "countryName": "Österreich",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:grz:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "GVA",
+        "city": "Genf",
+        "country": "CH",
+        "countryName": "Schweiz",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:gva:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "GVA",
+        "city": "Genf",
+        "country": "CH",
+        "countryName": "Schweiz",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:gva:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "HAM",
+        "city": "Hamburg",
+        "country": "DE",
+        "countryName": "Deutschland",
+        "region": "Deutschland"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 20000,
+      "standardMiles": 40000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:ham:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "HAM",
+        "city": "Hamburg",
+        "country": "DE",
+        "countryName": "Deutschland",
+        "region": "Deutschland"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 25000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:ham:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "HEL",
+        "city": "Helsinki",
+        "country": "FI",
+        "countryName": "Finnland",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:hel:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "HRG",
+        "city": "Hurghada",
+        "country": "EG",
+        "countryName": "Ägypten",
+        "region": "Nordafrika"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 26000,
+      "standardMiles": 42000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:hrg:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "KLU",
+        "city": "Klagenfurt",
+        "country": "AT",
+        "countryName": "Österreich",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:klu:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "KRK",
+        "city": "Krakau",
+        "country": "PL",
+        "countryName": "Polen",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:krk:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "LIN",
+        "city": "Mailand Linate",
+        "country": "IT",
+        "countryName": "Italien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:lin:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "LIN",
+        "city": "Mailand Linate",
+        "country": "IT",
+        "countryName": "Italien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:lin:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "LPA",
+        "city": "Las Palmas",
+        "country": "ES",
+        "countryName": "Spanien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 26000,
+      "standardMiles": 42000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:lpa:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "LYS",
+        "city": "Lyon",
+        "country": "FR",
+        "countryName": "Frankreich",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:lys:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "LYS",
+        "city": "Lyon",
+        "country": "FR",
+        "countryName": "Frankreich",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:lys:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "MAD",
+        "city": "Madrid",
+        "country": "ES",
+        "countryName": "Spanien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:mad:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "MLA",
+        "city": "Malta",
+        "country": "MT",
+        "countryName": "Malta",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:mla:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "MUC",
+        "city": "München",
+        "country": "DE",
+        "countryName": "Deutschland",
+        "region": "Deutschland"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 20000,
+      "standardMiles": 40000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:muc:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "MUC",
+        "city": "München",
+        "country": "DE",
+        "countryName": "Deutschland",
+        "region": "Deutschland"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 25000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:muc:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "MXP",
+        "city": "Mailand Malpensa",
+        "country": "IT",
+        "countryName": "Italien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:mxp:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "MXP",
+        "city": "Mailand Malpensa",
+        "country": "IT",
+        "countryName": "Italien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:mxp:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "NCL",
+        "city": "Newcastle",
+        "country": "GB",
+        "countryName": "Großbritannien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:ncl:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "RMF",
+        "city": "Marsa Alam",
+        "country": "EG",
+        "countryName": "Ägypten",
+        "region": "Nordafrika"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 26000,
+      "standardMiles": 42000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:rmf:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "SKG",
+        "city": "Thessaloniki",
+        "country": "GR",
+        "countryName": "Griechenland",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:skg:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "STR",
+        "city": "Stuttgart",
+        "country": "DE",
+        "countryName": "Deutschland",
+        "region": "Deutschland"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 20000,
+      "standardMiles": 40000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:str:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "STR",
+        "city": "Stuttgart",
+        "country": "DE",
+        "countryName": "Deutschland",
+        "region": "Deutschland"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 25000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:str:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "SZG",
+        "city": "Salzburg",
+        "country": "AT",
+        "countryName": "Österreich",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:szg:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "SZG",
+        "city": "Salzburg",
+        "country": "AT",
+        "countryName": "Österreich",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:szg:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "TUN",
+        "city": "Tunis",
+        "country": "TN",
+        "countryName": "Tunesien",
+        "region": "Nordafrika"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 26000,
+      "standardMiles": 42000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:tun:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "WAW",
+        "city": "Warschau",
+        "country": "PL",
+        "countryName": "Polen",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:waw:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "ZAG",
+        "city": "Zagreb",
+        "country": "HR",
+        "countryName": "Kroatien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:zag:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "ZRH",
+        "city": "Zürich",
+        "country": "CH",
+        "countryName": "Schweiz",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:zrh:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "EW",
+        "name": "Eurowings"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Deutschland",
+        "country": "DE"
+      },
+      "destination": {
+        "iata": "ZRH",
+        "city": "Zürich",
+        "country": "CH",
+        "countryName": "Schweiz",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ew:de*:zrh:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
         "code": "LG",
         "name": "Luxair"
       },
@@ -2650,6 +6475,2046 @@
       },
       "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
       "id": "blog-meilenoptimieren:flight:lg:lux:vie:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "AMS",
+        "city": "Amsterdam",
+        "country": "NL",
+        "countryName": "Niederlande",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:ams:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "AMS",
+        "city": "Amsterdam",
+        "country": "NL",
+        "countryName": "Niederlande",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:ams:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "BUD",
+        "city": "Budapest",
+        "country": "HU",
+        "countryName": "Ungarn",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:bud:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "BUD",
+        "city": "Budapest",
+        "country": "HU",
+        "countryName": "Ungarn",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:bud:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "DUS",
+        "city": "Düsseldorf",
+        "country": "DE",
+        "countryName": "Deutschland",
+        "region": "Deutschland"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:dus:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "DUS",
+        "city": "Düsseldorf",
+        "country": "DE",
+        "countryName": "Deutschland",
+        "region": "Deutschland"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:dus:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "EVN",
+        "city": "Eriwan",
+        "country": "AM",
+        "countryName": "Armenien",
+        "region": "Asien"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 43000,
+      "standardMiles": 75000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:evn:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "EVN",
+        "city": "Eriwan",
+        "country": "AM",
+        "countryName": "Armenien",
+        "region": "Asien"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 26000,
+      "standardMiles": 42000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:evn:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "GVA",
+        "city": "Genf",
+        "country": "CH",
+        "countryName": "Schweiz",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:gva:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "GVA",
+        "city": "Genf",
+        "country": "CH",
+        "countryName": "Schweiz",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:gva:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "IST",
+        "city": "Istanbul",
+        "country": "TR",
+        "countryName": "Türkei",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:ist:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "IST",
+        "city": "Istanbul",
+        "country": "TR",
+        "countryName": "Türkei",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:ist:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "KRK",
+        "city": "Krakau",
+        "country": "PL",
+        "countryName": "Polen",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 25000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:krk:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "KTW",
+        "city": "Kattowitz",
+        "country": "PL",
+        "countryName": "Polen",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 25000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:ktw:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "LAX",
+        "city": "Los Angeles",
+        "country": "US",
+        "countryName": "USA",
+        "region": "Nordamerika"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 61000,
+      "standardMiles": 125000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:lax:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "LAX",
+        "city": "Los Angeles",
+        "country": "US",
+        "countryName": "USA",
+        "region": "Nordamerika"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:lax:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "LAX",
+        "city": "Los Angeles",
+        "country": "US",
+        "countryName": "USA",
+        "region": "Nordamerika"
+      },
+      "tripType": "roundtrip",
+      "cabin": "premium_economy",
+      "miles": 42000,
+      "standardMiles": 85000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:lax:premium_economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "OMR",
+        "city": "Oradea",
+        "country": "RO",
+        "countryName": "Rumänien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:omr:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "OMR",
+        "city": "Oradea",
+        "country": "RO",
+        "countryName": "Rumänien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:omr:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "OSR",
+        "city": "Ostrava",
+        "country": "CZ",
+        "countryName": "Tschechien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:osr:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "OSR",
+        "city": "Ostrava",
+        "country": "CZ",
+        "countryName": "Tschechien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:osr:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "PRG",
+        "city": "Prag",
+        "country": "CZ",
+        "countryName": "Tschechien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:prg:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "PRG",
+        "city": "Prag",
+        "country": "CZ",
+        "countryName": "Tschechien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:prg:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "RZE",
+        "city": "Rzeszów",
+        "country": "PL",
+        "countryName": "Polen",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 25000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:rze:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "SZZ",
+        "city": "Stettin",
+        "country": "PL",
+        "countryName": "Polen",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 25000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:szz:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "TLL",
+        "city": "Tallinn",
+        "country": "EE",
+        "countryName": "Estland",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:tll:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "TLL",
+        "city": "Tallinn",
+        "country": "EE",
+        "countryName": "Estland",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:tll:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "VIE",
+        "city": "Wien",
+        "country": "AT",
+        "countryName": "Österreich",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:vie:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "VIE",
+        "city": "Wien",
+        "country": "AT",
+        "countryName": "Österreich",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:vie:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "VNO",
+        "city": "Vilnius",
+        "country": "LT",
+        "countryName": "Litauen",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:vno:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "VNO",
+        "city": "Vilnius",
+        "country": "LT",
+        "countryName": "Litauen",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:vno:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "WAW",
+        "city": "Warschau",
+        "country": "PL",
+        "countryName": "Polen",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 25000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:waw:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "ZRH",
+        "city": "Zürich",
+        "country": "CH",
+        "countryName": "Schweiz",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "business",
+      "miles": 25000,
+      "standardMiles": 50000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:zrh:business:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "LO",
+        "name": "LOT Polish Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Polen",
+        "country": "PL"
+      },
+      "destination": {
+        "iata": "ZRH",
+        "city": "Zürich",
+        "country": "CH",
+        "countryName": "Schweiz",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-01",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:lo:pl*:zrh:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "OU",
+        "name": "Croatia Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Kroatien",
+        "country": "HR"
+      },
+      "destination": {
+        "iata": "BRU",
+        "city": "Brüssel",
+        "country": "BE",
+        "countryName": "Belgien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ou:hr*:bru:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "OU",
+        "name": "Croatia Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Kroatien",
+        "country": "HR"
+      },
+      "destination": {
+        "iata": "CPH",
+        "city": "Kopenhagen",
+        "country": "DK",
+        "countryName": "Dänemark",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ou:hr*:cph:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "OU",
+        "name": "Croatia Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Kroatien",
+        "country": "HR"
+      },
+      "destination": {
+        "iata": "FCO",
+        "city": "Rom",
+        "country": "IT",
+        "countryName": "Italien",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ou:hr*:fco:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "OU",
+        "name": "Croatia Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Kroatien",
+        "country": "HR"
+      },
+      "destination": {
+        "iata": "MUC",
+        "city": "München",
+        "country": "DE",
+        "countryName": "Deutschland",
+        "region": "Deutschland"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ou:hr*:muc:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "OU",
+        "name": "Croatia Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Kroatien",
+        "country": "HR"
+      },
+      "destination": {
+        "iata": "SJJ",
+        "city": "Sarajevo",
+        "country": "BA",
+        "countryName": "Bosnien und Herzegowina",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ou:hr*:sjj:economy:roundtrip:2026-12-31",
+      "firstSeen": "2026-12-26",
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "category": "flight",
+      "offerType": "meilenschnaeppchen",
+      "sourceId": "blog-meilenoptimieren",
+      "airline": {
+        "code": "OU",
+        "name": "Croatia Airlines"
+      },
+      "origin": {
+        "iata": null,
+        "label": "Flughäfen in Kroatien",
+        "country": "HR"
+      },
+      "destination": {
+        "iata": "ZRH",
+        "city": "Zürich",
+        "country": "CH",
+        "countryName": "Schweiz",
+        "region": "Europa"
+      },
+      "tripType": "roundtrip",
+      "cabin": "economy",
+      "miles": 12000,
+      "standardMiles": 28000,
+      "copay": null,
+      "cashPrice": null,
+      "bookingPeriod": {
+        "from": "2026-12-01",
+        "to": "2026-12-31",
+        "toExplicit": true
+      },
+      "travelPeriod": {
+        "from": "2027-01-15",
+        "to": "2027-02-28"
+      },
+      "sources": [
+        {
+          "type": "blog",
+          "name": "meilenoptimieren.com",
+          "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+          "retrievedAt": "2026-12-26"
+        }
+      ],
+      "verification": {
+        "primaryConfirmed": false
+      },
+      "notes": "Laut Blog-Liste Dezember 2026; Zuzahlung nicht je Ziel genannt.",
+      "id": "blog-meilenoptimieren:flight:ou:hr*:zrh:economy:roundtrip:2026-12-31",
       "firstSeen": "2026-12-26",
       "lastConfirmed": "2026-12-26"
     },
