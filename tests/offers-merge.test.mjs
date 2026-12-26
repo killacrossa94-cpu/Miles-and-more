@@ -147,3 +147,30 @@ test('Seitendaten: nur buchbare Flüge, mit Wert, Relevanz und Warnhinweis', () 
   assert.equal(o.remainingDays, 21);
   assert.equal(o.sourceWarning.status, 'error');
 });
+
+test('Seitendaten: Blog-Angebot weicht dem gleichen Angebot aus der Primärquelle', () => {
+  const build = (offers) => buildSiteData({
+    offers, sources: SOURCES, meta: {}, awardChart: null, config, today: TODAY, builtAt: 'x',
+  }).offers;
+  const land = { iata: null, label: 'Flughäfen in Deutschland', country: 'DE' };
+  const muc = { iata: 'MUC', city: 'München', country: 'DE' };
+
+  // gleiches Angebot, einmal mit Flughafen und einmal nur mit Land
+  assert.deepEqual(build([offer(), blogOnly(), blogOnly({ origin: land })]).map((o) => o.sourceId), ['mm-meilenschnaeppchen']);
+  // andere Klasse, anderer Flughafen oder nur im Blog: bleibt sichtbar
+  assert.equal(build([offer(), blogOnly({ cabin: 'business' })]).length, 2);
+  assert.equal(build([offer(), blogOnly({ origin: muc })]).length, 2);
+  assert.equal(build([blogOnly({ origin: land })]).length, 1);
+  // abgelaufenes Primärangebot verdrängt nichts
+  const alt = offer({ bookingPeriod: { from: '2026-09-01', to: '2026-09-30', toExplicit: true } });
+  assert.equal(build([alt, blogOnly()]).length, 1);
+  // Zuzahlung und Barpreis, die nur der Blog kennt, gehen nicht verloren; eigene Angaben haben Vorrang
+  const [ergaenzt] = build([offer({ copay: null, cashPrice: null }), blogOnly()]);
+  assert.equal(ergaenzt.sourceId, 'mm-meilenschnaeppchen');
+  assert.equal(ergaenzt.copay.amount, 300);
+  assert.equal(ergaenzt.cashPrice.amount, 900);
+  const [eigene] = build([offer(), blogOnly({ copay: { ...offer().copay, amount: 999 } })]);
+  assert.equal(eigene.copay.amount, 300);
+  // ein nur für das Land genannter Preis wird keinem einzelnen Flughafen zugeschrieben
+  assert.equal(build([offer({ copay: null }), blogOnly({ origin: land })])[0].copay, null);
+});
