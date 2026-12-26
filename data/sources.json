@@ -5,15 +5,15 @@
       "id": "mm-meilenschnaeppchen",
       "name": "Miles & More – Meilenschnäppchen",
       "type": "primary",
-      "url": "https://www.miles-and-more.com/de/de/program/flight-benefits/award-flight-specials/mileage-bargains.html",
-      "status": "error",
-      "lastAttempt": "2026-12-26T09:48:51.573Z",
-      "lastSuccess": null,
+      "url": "https://www.miles-and-more.com/de/de/spend/flights.html",
+      "status": "ok",
+      "lastAttempt": "2026-12-26T10:23:20.844Z",
+      "lastSuccess": "2026-12-26T10:23:20.844Z",
       "robots": {
         "allowed": true,
         "checkedAt": "2026-12-26"
       },
-      "message": "HTTP 403 (Bot-Schutz)"
+      "message": "Von Hand im Browser gelesen"
     },
     {
       "id": "mm-award-favoriten",
@@ -48,14 +48,14 @@
       "name": "Prämientabelle Partner-Airlines (gepflegte JSON-Datei)",
       "type": "chart",
       "url": "https://www.miles-and-more.com/content/dam/mmg/touchpoint/web/pdf/Flight_Awards_EN.pdf",
-      "status": "error",
-      "lastAttempt": "2026-12-26T09:36:56.061Z",
-      "lastSuccess": null,
+      "status": "ok",
+      "lastAttempt": "2026-12-26T10:23:20.000Z",
+      "lastSuccess": "2026-12-26T10:23:20.000Z",
       "robots": {
         "allowed": true,
         "checkedAt": "2026-12-26"
       },
-      "message": "PDF nicht als Text lesbar, nicht abgerufen"
+      "message": "Stand 3. März 2026, von Hand übernommen"
     },
     {
       "id": "blog-meilenoptimieren",

@@ -1,11 +1,90 @@
 {
   "_hinweis": "Feste Prämientabelle (Standardraten) für Award Flights mit Partner-Airlines. Werte nur aus der offiziellen Miles-&-More-Tabelle übernehmen; Stand-Datum immer mitpflegen. Leere Tabelle = noch nicht erfasst.",
-  "stand": null,
+  "stand": "2026-03-03",
   "source": {
     "name": "Miles & More – Award-Flight-Tabelle (PDF)",
     "url": "https://www.miles-and-more.com/content/dam/mmg/touchpoint/web/pdf/Flight_Awards_EN.pdf"
   },
-  "tripType": "oneway",
-  "note": null,
-  "rows": []
+  "tripType": "roundtrip",
+  "note": "Gilt nicht für Lufthansa, SWISS, Austrian, Discover Airlines, Air Dolomiti und Lufthansa City: Dort wird der Meilenpreis je Flug berechnet. Für Croatia Airlines gelten auf manchen Strecken eigene Werte. Kanaren, Madeira und Azoren zählen zur Region Nordafrika. Steuern, Gebühren und Zuschläge kommen dazu.",
+  "rows": [
+    {
+      "route": "Europa ↔ Europa",
+      "economy": 28000,
+      "business": 50000
+    },
+    {
+      "route": "Inlandsflug innerhalb Europas",
+      "economy": 25000,
+      "business": 40000
+    },
+    {
+      "route": "Europa ↔ Nordamerika",
+      "economy": 50000,
+      "premium_economy": 85000,
+      "business": 125000,
+      "first": 215000
+    },
+    {
+      "route": "Europa ↔ Hawaii",
+      "economy": 95000,
+      "business": 215000,
+      "first": 330000
+    },
+    {
+      "route": "Europa ↔ Mittelamerika/Karibik",
+      "economy": 70000,
+      "premium_economy": 95000,
+      "business": 140000,
+      "first": 225000
+    },
+    {
+      "route": "Europa ↔ Südamerika",
+      "economy": 75000,
+      "premium_economy": 110000,
+      "business": 160000,
+      "first": 245000
+    },
+    {
+      "route": "Europa ↔ Naher Osten/Kaukasus/Nordafrika/Zentralafrika",
+      "economy": 42000,
+      "premium_economy": 55000,
+      "business": 75000,
+      "first": 140000
+    },
+    {
+      "route": "Europa ↔ Südliches Afrika",
+      "economy": 50000,
+      "premium_economy": 85000,
+      "business": 125000,
+      "first": 215000
+    },
+    {
+      "route": "Europa ↔ Indien",
+      "economy": 50000,
+      "premium_economy": 85000,
+      "business": 125000,
+      "first": 215000
+    },
+    {
+      "route": "Europa ↔ Südostasien",
+      "economy": 85000,
+      "premium_economy": 110000,
+      "business": 200000,
+      "first": 260000
+    },
+    {
+      "route": "Europa ↔ Zentralasien/Ferner Osten",
+      "economy": 75000,
+      "premium_economy": 110000,
+      "business": 170000,
+      "first": 260000
+    },
+    {
+      "route": "Europa ↔ Australien/Neuseeland/Ozeanien",
+      "economy": 95000,
+      "business": 215000,
+      "first": 330000
+    }
+  ]
 }

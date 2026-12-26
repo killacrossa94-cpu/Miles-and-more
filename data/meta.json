@@ -4,12 +4,12 @@
     "removedExpired": 0
   },
   "lastAiRun": {
-    "at": "2026-12-26T09:48:51.573Z",
-    "model": "claude-sonnet-5-5",
+    "at": "2026-12-26T10:23:20.844Z",
+    "model": "claude-opus-5-6 (Liste im Browser gelesen)",
     "searchesUsed": 0,
-    "fetchesUsed": 4,
+    "fetchesUsed": 0,
     "searchLimit": 40,
-    "added": 115,
+    "added": 596,
     "changed": 0,
     "removed": 0,
     "rejected": 0,
