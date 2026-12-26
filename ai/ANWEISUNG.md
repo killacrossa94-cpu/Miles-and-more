@@ -42,7 +42,7 @@ Reihenfolge (Platzhalter: `{MONAT}` `{JAHR}` `{AIRLINE}` `{ZIEL}` `{MEILEN}`):
    Es gibt selten Treffer, also höchstens 3–5 Suchen.
 5. **Aktionen und Favoriten** (2 Suchen): `Award Flight Specials Aktion {MONAT} {JAHR}`. Trenne Einlöse-Aktionen von
    Sammel-Aktionen und bezahlten Upgrades; nur Einlöse-Aktionen gehören hierher.
-6. **Barpreise** (1 Suche je übernommenem Angebot): `{VON} {NACH} Hin- und Rückflug {KLASSE} {REISEMONAT} {JAHR} Preis`.
+6. **Barpreise** (1 Suche je Angebot der Auswahl, siehe Ablauf Schritt 5): `{VON} {NACH} Hin- und Rückflug {KLASSE} {REISEMONAT} {JAHR} Preis`.
    Ein „ab“-Preis ohne Klasse und Reiseart zählt nicht, dann `cashPrice: null`.
 
 **Wenn eine Seite gesperrt ist** (HTTP 403, Bot-Schutz): Versuche nicht, die Sperre zu umgehen (kein anderer User-Agent, keine Umwege).
@@ -80,12 +80,20 @@ Erfahrungswerte:
    für ein Datum im Reisezeitraum (Google Flights, Kayak, Skyscanner, Airline-Seite).
    Nur konkret gefundene Preise mit URL und Abrufdatum, immer `approx: true`. Findest du nichts Passendes: `cashPrice: null`.
    **Niemals schätzen.** Ein Preis einer anderen Strecke, Klasse oder Reiseart ist ungültig.
+   **Auswahl bei vielen Angeboten:** Sind es mehr als 25 Angebote ohne aktuellen Preis, suche nur für die 25 interessantesten.
+   Zuerst Angebote mit bekannter Zuzahlung (nur dort lässt sich der Wert pro Meile berechnen), dann die mit der größten Ersparnis
+   gegenüber `standardMiles`. Alle übrigen übernimmst du trotzdem, mit `cashPrice: null`.
 6. **Prämientabelle** (`data/award-chart.json`): Nur wenn `rows` leer ist oder `stand` älter als 180 Tage, lies die offizielle Tabelle
    (URL in der Datei) und trage Strecke und Meilen je Klasse ein. `stand` setzt du auf das Datum der Tabelle.
    Diese Datei bearbeitest du direkt.
 7. Schreibe das Ergebnis nach **AUSGABE** (Aufbau siehe unten) und führe dann aus:
    `node scripts/apply-update.mjs <AUSGABE>`.
    Meldet das Skript abgelehnte Angebote (✗), korrigiere die Datei und führe es erneut aus.
+   **Viele Angebote:** Willst du die Ergebnisdatei mit einem Hilfsskript erzeugen, lege es mit dem Write-Werkzeug unter
+   `scripts/tmp/` an (z. B. `scripts/tmp/gen.mjs`) und starte es als eigenen Befehl: `node scripts/tmp/gen.mjs`.
+   Bei MODUS `ci` sind nur `node scripts/…`, `npm test` und `npm run build` erlaubt. Skripte unter `/tmp`, `mkdir` und
+   `cat > …` sind nicht freigegeben. Wird ein Befehl abgelehnt, arbeite mit den erlaubten Befehlen weiter, statt den Lauf zu beenden.
+   Der Lauf zählt erst, wenn `apply-update` durchgelaufen ist, auch bei null Angeboten.
 8. `npm test` und `npm run build` ausführen. Beides muss fehlerfrei durchlaufen.
 9. `node scripts/ai-run-end.mjs` ausführen und die Zahl der Websuchen nennen.
 10. Nur bei MODUS `lokal`: `git add data && git commit -m "KI-Lauf: Angebote aktualisiert" && git push`.
@@ -95,10 +103,12 @@ Erfahrungswerte:
 Hake jeden Punkt ab, bevor du den Lauf beendest:
 
 - [ ] Jede Quelle aus `data/sources.json` wurde versucht und mit Status gemeldet.
-- [ ] Für **jedes** übernommene Angebot wurde ein Barpreis gesucht (mindestens 1 Suche je Angebot). Nur wenn nichts Passendes
+- [ ] `apply-update` ist durchgelaufen. Ohne diesen Schritt ist nichts gespeichert.
+- [ ] Für jedes Angebot der Auswahl aus Schritt 5 (höchstens 25) wurde ein Barpreis gesucht. Nur wenn nichts Passendes
       gefunden wurde, bleibt `cashPrice: null`.
 - [ ] Reisezeitraum (`travelPeriod`) ist eingetragen, wenn die Quelle ihn nennt.
-- [ ] Meldet `apply-update` „Lücken“ und sind noch Suchen frei, wurden sie recherchiert und `apply-update` erneut ausgeführt.
+- [ ] Meldet `apply-update` „Lücken“ bei Angeboten der Auswahl und sind noch Suchen frei, wurden sie recherchiert und
+      `apply-update` erneut ausgeführt.
 - [ ] Unbenutzte Suchen sind kein Erfolg. Höre erst auf, wenn die Checkliste erfüllt ist oder die Obergrenze erreicht ist.
 
 ## Aufbau der Ergebnisdatei
