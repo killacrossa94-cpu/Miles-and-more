@@ -1,20 +1,51 @@
 {
-  "at": "2026-10-03T10:04:14.898Z",
+  "at": "2026-12-26T09:36:56.061Z",
   "model": "claude-sonnet-5-5",
-  "searchesUsed": 7,
-  "fetchesUsed": 8,
+  "searchesUsed": 6,
+  "fetchesUsed": 6,
   "searchLimit": 40,
   "added": 0,
   "changed": 0,
   "removed": 0,
   "rejected": 0,
-  "discarded": 0,
+  "discarded": 6,
   "details": {
     "added": [],
     "changed": [],
     "removed": [],
-    "unchanged": 4,
+    "unchanged": 130,
     "rejected": [],
-    "discarded": []
+    "discarded": [
+      {
+        "title": "Eurowings-Angebote Dezember 2026 (ca. 60 Ziele)",
+        "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+        "reason": "Abflughafen im Blog nicht je Angebot genannt (Abflugregel „von/nach Land“); Ausrichtung nicht eindeutig"
+      },
+      {
+        "title": "LOT-Angebote Dezember 2026 (ca. 34 Ziele)",
+        "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+        "reason": "Abflughafen im Blog nicht je Angebot genannt (Abflugregel „von/nach Land“); Ausrichtung nicht eindeutig"
+      },
+      {
+        "title": "ITA-Airways-Angebote Dezember 2026 (ca. 14 Ziele)",
+        "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+        "reason": "Abflughafen im Blog nicht je Angebot genannt (Abflugregel „von/nach Land“); Ausrichtung nicht eindeutig"
+      },
+      {
+        "title": "Croatia-Airlines-Angebote Dezember 2026 (6 Ziele)",
+        "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+        "reason": "Abflughafen im Blog nicht je Angebot genannt (Abflugregel „von/nach Land“); Ausrichtung nicht eindeutig"
+      },
+      {
+        "title": "Brussels Airlines ITA/Algier, ITA-Angebote",
+        "url": "https://meilenoptimieren.com/miles-and-more-meilenschnaeppchen-angebote/",
+        "reason": "Abflughafen im Blog nicht je Angebot genannt (Abflugregel „von/nach Land“); Ausrichtung nicht eindeutig"
+      },
+      {
+        "title": "Barpreise BRU–JFK / BRU–KGL Business März 2027",
+        "url": "https://www.brusselsairlines.com/",
+        "reason": "Suche ohne passenden Preis für Strecke, Klasse und Zeitraum; cashPrice bleibt null"
+      }
+    ]
   }
 }
